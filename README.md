@@ -1,0 +1,1 @@
+Restores tmux session layouts mapped to docker layer digests from clipboard input. Emits an ndjson event stream with color output disabled by default.
